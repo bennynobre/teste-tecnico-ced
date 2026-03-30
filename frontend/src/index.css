@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilo global básico para o fundo mudar suavemente no Dark Mode */
+body {
+  @apply bg-ced-light text-gray-900 transition-colors duration-300 dark:bg-ced-dark dark:text-gray-100;
+}
