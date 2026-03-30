@@ -7,6 +7,10 @@ A aplicação consiste em uma plataforma web onde:
 * **Professores** podem criar atividades, visualizar respostas e corrigir alunos.
 * **Alunos** podem visualizar atividades, enviar respostas e acompanhar correções.
 
+## 🎬 Demonstração
+
+![Demonstração da aplicação](docs/demo.gif)
+
 ---
 
 ## 🛠️ Tecnologias Utilizadas
@@ -47,7 +51,7 @@ A aplicação consiste em uma plataforma web onde:
 1. Clone o repositório:
 
 ```bash
-git clone <SEU_LINK_DO_GITHUB>
+git clone https://github.com/bennynobre/teste-tecnico-ced.git
 cd plataforma-escolar
 ```
 
